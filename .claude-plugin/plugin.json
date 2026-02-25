@@ -1,0 +1,13 @@
+{
+  "name": "logo-generator",
+  "description": "Generate custom SVG logos with adaptive brainstorming and full brand kit export. Scans project context to inform design. Outputs favicons, social images, dark/light/mono SVG variants, PWA manifest, and an HTML preview.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sacredvoid",
+    "email": "sacredvoid@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/sacredvoid/logo-generator",
+  "repository": "https://github.com/sacredvoid/logo-generator",
+  "license": "MIT",
+  "keywords": ["logo", "branding", "svg", "favicon", "design", "brand-kit", "social-images", "pwa", "generator"]
+}
